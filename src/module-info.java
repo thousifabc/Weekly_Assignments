@@ -4,5 +4,5 @@
 /**
  * 
  */
-module Project1_Basic {
+module Weekly_assignments {
 }
